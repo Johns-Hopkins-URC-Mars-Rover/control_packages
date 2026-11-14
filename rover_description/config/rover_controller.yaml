@@ -12,9 +12,10 @@ diff_drive_controller:
   ros__parameters:
     left_wheel_names: ["left_front_joint", "left_mid_joint", "left_back_joint"]
     right_wheel_names: ["right_front_joint", "right_mid_joint", "right_back_joint"]
-    right_wheel_radius_multiplier: -1.0
     wheel_separation: 0.52
     wheel_radius: 0.1
+
+    right_wheel_radius_multiplier: -1.0
     publish_limited_velocity: true
 
     linear.x.has_acceleration_limits: true
@@ -37,6 +38,7 @@ diff_drive_controller:
     publish_rate: 50.0
     cmd_vel_timeout: 0.5
 
+    enable_odom_tf: false
     use_stamped_vel: false
 
 joint_state_broadcaster:
