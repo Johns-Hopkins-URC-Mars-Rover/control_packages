@@ -509,6 +509,9 @@
       <plugin>cubemars_hardware/CubeMarsSystemHardware</plugin>
       <!--which can channel on the mjbots pi hat the motor(s) plugged into-->
       <param name="can_channel">1</param>
+      <param name="torque_trip_duration_ms">5000</param>
+      <param name="peak_torque_trip_duration_ms">40</param>
+      <param name="can_log_file">~/tmp/cubemars_can.csv</param>
     </hardware>
 
     <joint name="left_front_joint">
@@ -518,11 +521,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
@@ -543,11 +546,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
@@ -568,11 +571,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
@@ -594,11 +597,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
@@ -620,11 +623,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
@@ -646,11 +649,11 @@
       <param name="pole_pairs">21</param>
       <param name="gear_ratio">10</param>
       <param name="kt">0.123</param>
-      <param name="max_current">18.0</param>
-      <param name="max_torque">18.0</param>
+      <param name="max_current">7.2</param>
+      <param name="max_torque">8.3</param>
+      <param name="peak_torque">20.0</param>
       <param name="max_velocity">31.416</param>
       <param name="enc_off">0</param>
-      <param name="trq_limit">18</param>
 
       <param name="read_only">0</param>
 
